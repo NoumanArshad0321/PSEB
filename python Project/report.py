@@ -1,18 +1,4 @@
-# students=int(input("How many students? "))
 
-# if students > 0 and students<=100:
-#     def get_marks():
-  
-#      for i in students:
-     
-#       student_name = input("Enter the name of student ")
-#       english = int(input("English marks: "))
-#       math = int(input("Math marks : "))
-
-
-
-# else:
-#    print("invalid input.")
 
 
 SUBJECTS = ("English", "Maths", "Computer")
