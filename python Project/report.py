@@ -108,3 +108,5 @@ for student in students:
 average = total_percentage / number
 
 print("Class average:", round(average, 2), "%")
+
+    
