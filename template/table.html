@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Seminar Schedule - Nouman Arshad</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <style>
+    table {
+      border-collapse: collapse;
+      font-family: Times New Roman, serif;
+      font-size: 18px;
+    }
+    th, td {
+      border: 1px solid black;
+      padding: 8px 12px;
+      text-align: center;
+    }
+    th {
+      font-weight: bold;
+    }
+    .day {
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+  <h1>Seminar Schedule</h1>
+
+  <!--
+    Exercise 3 - table.html
+    Day spans 3 header rows, Seminar spans 3 columns,
+    Schedule spans 2 columns, Topic spans 2 header rows.
+    Monday spans 2 rows, Tuesday spans 3 rows.
+    Yellow = #FFFFCC, purple = #CCCCFF, green = #CCFFCC.
+  -->
+  <table>
+    <tr>
+      <th rowspan="3">Day</th>
+      <th colspan="3">Seminar</th>
+    </tr>
+    <tr>
+      <th colspan="2">Schedule</th>
+      <th rowspan="2">Topic</th>
+    </tr>
+    <tr>
+      <th>Begin</th>
+      <th>End</th>
+    </tr>
+
+    <tr>
+      <td class="day" rowspan="2">Monday</td>
+      <td rowspan="2" style="background-color: #FFFFCC;">8:00 a.m.</td>
+      <td rowspan="2" style="background-color: #CCCCFF;">5:00 p.m.</td>
+      <td>Introduction to XML</td>
+    </tr>
+    <tr>
+      <td>Validity: DTD and Relax NG</td>
+    </tr>
+
+    <tr>
+      <td class="day" rowspan="3">Tuesday</td>
+      <td style="background-color: #FFFFCC;">8:00 a.m.</td>
+      <td style="background-color: #FFFFCC;">11:00 a.m.</td>
+      <td rowspan="2">XPath</td>
+    </tr>
+    <tr>
+      <td style="background-color: #FFFFCC;">11:00 a.m.</td>
+      <td style="background-color: #CCFFCC;">2:00 p.m.</td>
+    </tr>
+    <tr>
+      <td style="background-color: #CCFFCC;">2:00 p.m.</td>
+      <td style="background-color: #CCCCFF;">5:00 p.m.</td>
+      <td>XSL Transformations</td>
+    </tr>
+
+    <tr>
+      <td class="day">Wednesday</td>
+      <td style="background-color: #FFFFCC;">8:00 a.m.</td>
+      <td style="background-color: #CCFFCC;">12:00 p.m.</td>
+      <td>XSL Formatting Objects</td>
+    </tr>
+  </table>
+
+  <p><a href="links.html">Back to Links Page</a></p>
+</body>
+</html>
