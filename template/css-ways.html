@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Three Ways to Add CSS - Nouman Arshad</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Internal CSS: every paragraph is grey */
+    p {
+      color: grey;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    Exercise 11: Three ways to add CSS
+    Answer: The inline style wins for this heading. It is red, not green.
+    Inline CSS has the highest priority, then internal CSS, then external CSS.
+    So: inline (red) beats external (green) for this h1.
+    The other h1 below has no inline style, so it stays green from styles.css.
+  -->
+  <h1 style="color: red;">This heading is red - inline style wins</h1>
+  <p>This paragraph is grey, from the internal style in the head.</p>
+
+  <h1>This heading is green - from the external styles.css</h1>
+  <p>This paragraph is also grey, from the internal style.</p>
+
+  <p><a href="links.html">Back to Links page</a></p>
+</body>
+</html>

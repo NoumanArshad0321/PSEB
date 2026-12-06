@@ -1,0 +1,4 @@
+/* Exercise 11: External CSS - every h1 is green */
+h1 {
+  color: green;
+}
