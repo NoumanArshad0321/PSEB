@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admission Form</title>
+
+    <style>
+
+        body {
+            background-color: lightblue;
+            font-family: Arial;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        form {
+            background-color: white;
+            width: 400px;
+            margin: auto;
+            padding: 20px;
+            border: 2px solid gray;
+            border-radius: 10px;
+        }
+
+        input, select, textarea {
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid gray;
+            border-radius: 5px;
+        }
+
+        input[type="submit"] {
+            background-color: green;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        input[type="reset"] {
+            background-color: red;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: darkgreen;
+        }
+
+        input[type="reset"]:hover {
+            background-color: darkred;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <h1>Student Admission Form</h1>
+
+    <form>
+
+        <label>Student Name:</label>
+        <input type="text" placeholder="Enter your name">
+        <br><br>
+
+        <label>Father Name:</label>
+        <input type="text" placeholder="Enter father name">
+        <br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date">
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter email">
+        <br><br>
+
+        <label>Phone Number:</label>
+        <input type="number" placeholder="Enter phone number">
+        <br><br>
+
+        <label>Address:</label>
+        <textarea rows="3" cols="25"></textarea>
+        <br><br>
+
+        <label>Select Course:</label>
+        <select>
+            <option>Select Course</option>
+            <option>Computer Science</option>
+            <option>Software Engineering</option>
+            <option>Information Technology</option>
+        </select>
+        <br><br>
+
+        <label>Upload Picture:</label>
+        <input type="file">
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Clear">
+
+    </form>
+
+</body>
+</html>
