@@ -1,0 +1,108 @@
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #fffaf5;
+    color: #333;
+}
+
+:root {
+    --primary-color: #8b4513;
+    --secondary-color: #f5e6d3;
+    --text-color: #333;
+    --white-color: white;
+}
+
+/* Step 3: Navbar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--primary-color);
+    padding: 20px;
+}
+
+.navbar h2 {
+    color: var(--white-color);
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.navbar a {
+    color: var(--white-color);
+    text-decoration: none;
+}
+
+#home a {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+#home a:hover {
+    background-color: #5c2e0b;
+}
+
+
+
+
+#services {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#services h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.services div {
+    background-color: var(--secondary-color);
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.services h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.services p {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.services div:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+@media (max-width: 768px) {
+    .services {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .services {
+        grid-template-columns: 1fr;
+    }
+}
